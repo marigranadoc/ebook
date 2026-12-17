@@ -1,0 +1,5 @@
+UGC Tech na Prática — Lucas Novak
+
+Abra index.html em seu navegador ou hospede todos os arquivos desta pasta juntos. O HTML contém CSS, JavaScript e imagens incorporados da versão v7-Geist; os arquivos de vídeo e imagens laterais estão separados.
+
+Esta é uma reconstrução da versão publicada, usando o HTML v7 original e os arquivos de mídia recuperados. Não é uma exportação byte a byte do servidor. O bloco dos três celulares e o player foram recompostos. O checkout continua apontando para a Kiwify.
